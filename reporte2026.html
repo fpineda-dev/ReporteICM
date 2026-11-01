@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="css/reporte.css" rel="stylesheet"> <!--media="print"-->
+    <link rel="icon" type="favicon/x-icon" href="img/logo_transparente.png" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="fontello-b4a708b2/css/animation.css">
+    <title>Resumen Finanzas</title>
+</head>
+<body>
+    <h1>Resumen</h1>
+
+    <aside>
+        <address id="from">            
+            <span id="logoTitle"><img src="./img/logo_transparente.png" alt="logo ICM">
+            <P>Iglesia Cristo Misionera</P>
+            </span>
+            Desamparados, San Juan de Dios
+            Contiguo a la escuela Sotero Gonzales,
+            Calle la Amistad
+        </address>
+
+        <address id="to">
+            Reporte General de Finanzas
+      </address>
+    </aside>
+
+    <dl id="informations">
+      <dt>Periodo</dt>
+      <dd>
+        <input 
+            class="campo__field"
+            type="text" 
+            placeholder="Local" 
+            id="mes"  
+            size="4"                                   
+        >
+      </dd>
+      <dt>Fecha</dt>
+      <dd>
+        <input 
+            class="campo__field"
+            type="date" 
+            placeholder="Tu Fecha" 
+            id="fecha"
+            placeholder="dd-mm-yyyy" 
+            min="1997-01-01" max="2030-12-31"                  
+            >
+      </dd>
+    </dl>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Mes</th>                    
+          <th>Entradas</th>
+          <th>Salidas</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+
+
+
+      <tbody>
+        <!-- <tr>
+          <td>2025-12-05</td>
+          <td id="valdate">₡8,785</td>
+          <td>₡0</td>
+          <td>₡8,785</td>
+        </tr>
+        <tr>
+          <td>2025-12-15</td>
+          <td id="valdate">₡3300</td>
+          <td>₡0</td>
+          <td>₡3300</td>
+        </tr>
+        <tr>
+          <td>2025-12-19</td>
+          <td id="valdate">₡92,918</td>
+          <td>₡42,900</td>
+          <td>₡50,018</td>          
+        </tr> 
+        <tr>
+          <td>Lunes 29 Saldo Caja</td>
+          <td id="valdate">₡0</td>
+          <td>₡42,900</td>
+          <td>₡0</td>
+        </tr>-->
+         <tr>
+          <td>Enero</td>
+          <td id="valdate">₡427,310</td>
+          <td>₡347,895</td>
+          <td>₡79,415</td>
+        </tr>
+        <tr>
+          <td>Febrero</td>
+          <td id="valdate">₡468,935</td>
+          <td>₡277,736</td>
+          <td>₡191,199</td>
+        </tr>
+        <tr>
+          <td>Marzo</td>
+          <td id="valdate">₡333,070</td>
+          <td>₡299,206</td>
+          <td>₡33,864</td>
+        </tr>
+        <tr>
+          <td>Abril</td>
+          <td id="valdate">₡369,050</td>
+          <td>₡260,150</td>
+          <td>₡108,900</td>
+        </tr>
+        <tr>
+          <td>Mayo</td>
+          <td id="valdate">₡270,795</td>
+          <td>₡258,525</td>
+          <td>₡12,270</td>
+        </tr>
+        <tr>
+          <td>Junio</td>
+          <td id="valdate">₡242,365</td>
+          <td>₡182,992</td>
+          <td>₡59,373</td>
+        </tr>
+        <tr>
+          <td>Julio</td>
+          <td id="valdate">₡201,425</td>
+          <td>₡293,485</td>
+          <td>₡-92,060</td>
+        </tr> 
+         <tr>
+          <td>Agosto</td>
+          <td id="valdate">₡204,055</td>
+          <td>₡170,545</td>
+          <td>₡33,510</td>
+        </tr>
+        <tr>
+          <td>Septiembre</td>
+          <td id="valdate">₡224,305</td>
+          <td>₡289,180</td>
+          <td>₡-64,875</td>
+        </tr>
+        <tr>
+          <td>Octubre</td>
+          <td id="valdate">₡256,425</td>
+          <td>₡230,252</td>
+          <td>₡26,173</td>
+        </tr>
+       <!-- <tr>
+          <td>Noviembre</td>
+          <td id="valdate">₡431,000</td>
+          <td>₡399,759</td>
+          <td>₡31,241</td>
+        </tr>
+        <tr>
+          <td>Diciembre</td>
+          <td id="valdate">₡554,160</td>
+          <td>₡304,686</td>
+          <td>₡249,474</td>
+        </tr> -->
+
+      </tbody> 
+
+
+
+    </table>
+
+    <footer>
+      <table id="total">
+        <thead>
+          <tr>            
+            <th>Total Entradas</th>
+            <th>Total Salidas</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+       <tbody>
+          <tr>            
+            <td id="total_entradas">₡2,997,735</td>
+            <td id="total_salidas">₡2,609,966</td>
+            <td id="estado">₡387,769</td>
+          </tr>
+        </tbody> 
+      </table>
+    </footer>
+    <!-- <script type="module" src="./js/reporte.js"></script> -->
+
+   
+</body>
+</html>
